@@ -1,13 +1,6 @@
 import test from "node:test"
 import { describe, it, expect } from "vitest"
-
-export function sum(a: number, b: number) {
-    return a + b
-}
-
-export function subtract(a: number, b: number) {
-    return a - b
-}
+import { subtract, sum } from "./calculator"
 
 describe("Matematik funksiyalar", () => {
     it("ikki sonni qo'shish", () => {
@@ -15,7 +8,7 @@ describe("Matematik funksiyalar", () => {
     })
 
     test("Ikki sonni ayirish", () => {
-        expect(subtract(5,3)).toBe(4)
+        expect(subtract(5, 3)).toBe(4)
     })
 })
 
