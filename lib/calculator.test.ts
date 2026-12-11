@@ -15,7 +15,7 @@ describe("Matematik funksiyalar", () => {
     })
 
     test("Ikki sonni ayirish", () => {
-        expect(subtract(5,3)).toBe(3)
+        expect(subtract(5,3)).toBe(4)
     })
 })
 
